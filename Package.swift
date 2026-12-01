@@ -25,7 +25,7 @@ let package = Package(
         .package(url: "https://github.com/argmaxinc/WhisperKit.git", from: "1.1.1"),
         // Binario oficial de TDLib empaquetado como xcframework. Versión fijada: cada etiqueta es una
         // compilación concreta de TDLib.
-        .package(url: "https://github.com/Swiftgram/TDLibFramework.git", exact: "1.8.70-fe61d641"),
+        .package(url: "https://github.com/Swiftgram/TDLibFramework.git", exact: "1.8.71-f10611ee"),
     ] + sparkle,
     targets: [
         // Contratos y modelos compartidos. Sin dependencias.
