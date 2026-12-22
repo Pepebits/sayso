@@ -1,5 +1,5 @@
 {
-  "originHash" : "41bd4062dcf4991d6ab3ae7435c217238f19cde422d4b2fde23870ea08dc21e2",
+  "originHash" : "dc433c4b3545c83882eb79a37ddd02020a9dc1f33e766d6f650e1da88cac2761",
   "pins" : [
     {
       "identity" : "grdb.swift",
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Swiftgram/TDLibFramework.git",
       "state" : {
-        "revision" : "b690d210792739ce43b8364b7509a0f6d77163b1",
-        "version" : "1.8.70-fe61d641"
+        "revision" : "83b6df6d95320ca42acb1898d67d1c7a6d1c4182",
+        "version" : "1.8.71-f10611ee"
       }
     },
     {
